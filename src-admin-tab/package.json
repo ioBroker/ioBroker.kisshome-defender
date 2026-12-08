@@ -9,7 +9,7 @@
         "@iobroker/gui-components": "^10.4.10",
         "@iobroker/types-vis-2": "^2.20.15",
         "@module-federation/vite": "^1.23.9",
-        "@mui/icons-material": "^9.5.0",
+        "@mui/icons-material": "^9.6.0",
         "@mui/material": "^9.5.0",
         "@types/markdown-it": "^14.2.0",
         "@types/react": "^19.3.3",
